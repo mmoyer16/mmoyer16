@@ -9,7 +9,7 @@ service team. Most interested in aviation and systems software.
   [Case study →](https://github.com/mmoyer16/scfc-stars-case-study)
 - **StudyBuddy** — coursework tracker I'm building for my own use at SCU *(going public soon)*
 
-TypeScript · Dart/Flutter · Node · Postgres · C
+TypeScript · Dart/Flutter · Node · Postgres · C · Java
 
 [matthewmoyer.org](https://matthewmoyer.org) · [LinkedIn](https://www.linkedin.com/in/matthew-moyer-161m)
 <!--
