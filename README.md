@@ -1,4 +1,4 @@
-## Hi, I'm Matthew
+## Hi, I'm Matthew!
 
 I am a Computer Science and Engineering major at Santa Clara University. I build and maintain production software for
 San Carlos Flight Center, a flight school at KSQL, where I also lead
